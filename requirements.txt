@@ -1,0 +1,5 @@
+ecdsa>=0.18.0
+base58>=2.1.1
+pycryptodome>=3.19.0
+torch>=2.0.0
+numpy>=1.24.0
